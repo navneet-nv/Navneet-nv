@@ -1,5 +1,15 @@
 ## Hi there 👋
-
+I am NAVNEET KUMAR YADAV and i am a pre final year engineering student at NATIONAL INSTITUTE OF TECHNOLOGY, SILCHAR. 
+🔭 I'm currently working on my two projects: 1. Event logistics swarm
+                                              2. Bridge Now
+                                              3. Wear this!
+ 🌱 I am currently learning DSA-Data structures and algorithms
+ 👯 I am looking to collaborate on making of Bridge Now
+ 🤔 I am looking for help with System design for Bridge Now Project
+ 💬 Ask me about data structures and algorithms(DSA) and software development 
+ 📫 How to reach me: Email: navneet8256@gmail.com
+                     linkedin: www.linkedin.com/in/navneet-kumar-yadav-a672b0323
+ ⚡ Fun fact: I am addicted to locking in!!
 <!--
 **navneet-nv/Navneet-nv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
